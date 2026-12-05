@@ -42,18 +42,18 @@
     "typescript": "npm:@typescript/typescript6@^6.0.2"
   },
   "devDependencies": {
-    "@qlik/oxfmt-config": "^0.2.7",
-    "@qlik/oxlint-config": "^0.8.8",
+    "@qlik/oxfmt-config": "^0.2.8",
+    "@qlik/oxlint-config": "^0.8.9",
     "@qlik/tsconfig": "^1.1.0",
     "@types/node": "^26.6.11",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "oxlint-tsgolint": "^7.0.2009",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.8",
     "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@12.23.0"
+  "packageManager": "pnpm@12.26.0"
 }
