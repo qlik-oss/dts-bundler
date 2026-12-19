@@ -46,14 +46,14 @@
     "@qlik/oxlint-config": "^0.8.10",
     "@qlik/tsconfig": "^1.1.0",
     "@types/node": "^26.6.12",
-    "oxfmt": "^0.82.0",
-    "oxlint": "^1.97.0",
-    "oxlint-tsgolint": "^7.0.2009",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "tsdown": "^0.23.10",
     "vitest": "^5.1.2"
   },
   "engines": {
     "node": ">=22"
   },
-  "packageManager": "pnpm@12.29.0"
+  "packageManager": "pnpm@12.30.1"
 }
